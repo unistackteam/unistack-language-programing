@@ -1,0 +1,10 @@
+def message() -> str {
+    local text: str = "Hello from UniStack";
+    print(text);
+    return text;
+}
+
+def main() -> int {
+    message();
+    return 0;
+}
